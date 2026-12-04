@@ -372,5 +372,29 @@
     "durum": "reddedildi – 03-12-2026 (Ulaş: olmaz)",
     "metricool_id": 452279050,
     "metricool_uuid": "-4036756700279911110"
+  },
+  {
+    "dosya": "XRAIL - Horizontal/IMG_2583.HEIC",
+    "alt_klasor": "XRAIL - Horizontal",
+    "hazirlanma": "04-12-2026",
+    "yayin_gunu": "07-12-2026",
+    "tur": "aksiyon",
+    "durum": "taslak"
+  },
+  {
+    "dosya": "XRAIL - Horizontal/IMG_9245.JPG",
+    "alt_klasor": "XRAIL - Horizontal",
+    "hazirlanma": "04-12-2026",
+    "yayin_gunu": "07-12-2026",
+    "tur": "aksiyon",
+    "durum": "taslak"
+  },
+  {
+    "dosya": "XRAIL - Horizontal/XRAIL3.HEIC",
+    "alt_klasor": "XRAIL - Horizontal",
+    "hazirlanma": "04-12-2026",
+    "yayin_gunu": "07-12-2026",
+    "tur": "aksiyon",
+    "durum": "taslak"
   }
 ]
