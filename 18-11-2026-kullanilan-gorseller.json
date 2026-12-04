@@ -379,7 +379,9 @@
     "hazirlanma": "04-12-2026",
     "yayin_gunu": "07-12-2026",
     "tur": "aksiyon",
-    "durum": "taslak"
+    "durum": "taslak",
+    "metricool_id": 454016609,
+    "metricool_uuid": "-8465297799161363834"
   },
   {
     "dosya": "XRAIL - Horizontal/IMG_9245.JPG",
@@ -387,7 +389,9 @@
     "hazirlanma": "04-12-2026",
     "yayin_gunu": "07-12-2026",
     "tur": "aksiyon",
-    "durum": "taslak"
+    "durum": "taslak",
+    "metricool_id": 454016609,
+    "metricool_uuid": "-8465297799161363834"
   },
   {
     "dosya": "XRAIL - Horizontal/XRAIL3.HEIC",
@@ -395,6 +399,8 @@
     "hazirlanma": "04-12-2026",
     "yayin_gunu": "07-12-2026",
     "tur": "aksiyon",
-    "durum": "taslak"
+    "durum": "taslak",
+    "metricool_id": 454016609,
+    "metricool_uuid": "-8465297799161363834"
   }
 ]
